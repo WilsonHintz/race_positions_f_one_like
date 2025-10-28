@@ -1,0 +1,5 @@
+{
+  "name": "Race Position Animator",
+  "description": "Visualize race position data over time with an animated line chart. Paste your time-series position data (like F1 lap charts) to see boats, cars, or runners jockey for position in a dynamic and engaging animation.",
+  "requestFramePermissions": []
+}
